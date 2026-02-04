@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Role Play & Folk Dance 2026 | NCERT</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #f57c00;
+            --accent: #d84315;
+            --dark-red: #b71c1c;
+            --bg-cream: #fffaf5;
+        }
+
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-cream); scroll-behavior: smooth; }
+
+        /* Header / Hero Section with Color Gradient & Overlay */
+        .hero {
+            height: 100vh;
+            /* Vibrant Gradient Overlay */
+            background: linear-gradient(135deg, rgba(245, 124, 0, 0.8), rgba(183, 28, 28, 0.8)), 
+                        url('https://images.unsplash.com/photo-1590059530472-3f86e001878d?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover; 
+            background-attachment: fixed;
+            display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+            border-bottom: 10px solid var(--accent);
+        }
+
+        .hero h1 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 3.8rem; 
+            text-transform: uppercase;
+            text-shadow: 3px 3px 15px rgba(0,0,0,0.3);
+        }
+
+        .section-padding { padding: 80px 0; }
+        
+        .glass-card {
+            background: white; border-radius: 20px; padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05); border-top: 5px solid var(--primary);
+            height: 100%; transition: 0.3s;
+        }
+        .glass-card:hover { transform: translateY(-5px); }
+
+        .criteria-row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px dashed #eee; }
+        .mark-pill { background: var(--primary); color: white; padding: 2px 12px; border-radius: 50px; font-weight: bold; }
+
+        .navbar { background: rgba(183, 28, 28, 0.95) !important; backdrop-filter: blur(10px); }
+
+        /* Smaller Map Section */
+        .map-container { 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            height: 300px; /* Map size choto kora hoyeche */
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .btn-reg-main {
+            background: #ffffff;
+            color: var(--dark-red); 
+            border: none; padding: 15px 45px; border-radius: 50px;
+            font-weight: 700; font-size: 1.2rem; transition: 0.4s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .btn-reg-main:hover { transform: scale(1.1); background: var(--dark-red); color: white; }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="fas fa-university me-2"></i>NCERT 2026</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#roleplay">Role Play</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#folkdance">Folk Dance</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#location">Venue</a></li>
+                </ul>
+            </div>
+            <button class="btn btn-warning btn-sm ms-3 fw-bold rounded-pill" data-bs-toggle="modal" data-bs-target="#regModal">Register</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container" data-aos="zoom-in">
+            <div class="mb-4">
+                <span class="badge bg-light text-dark px-3 py-2 rounded-pill fw-bold">MINISTRY OF EDUCATION PRESENT</span>
+            </div>
+            <h1>National Role Play & <br>Folk Dance Competition</h1>
+            <h3 class="fw-light mt-3">Scheduled: 6 - 9 January, 2026</h3>
+            <p class="mt-2 text-white-50">Department of Education in Social Sciences (NCERT)</p>
+            <div class="mt-5">
+                <button class="btn btn-reg-main" data-bs-toggle="modal" data-bs-target="#regModal">
+                    <i class="fas fa-paper-plane me-2"></i>JOIN THE EVENT
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-7" data-aos="fade-right">
+                    <h2 class="fw-bold text-danger">About NCERT & NPEP</h2>
+                    <p class="mt-3">The <strong>National Population Education Project (NPEP)</strong> focuses on Adolescent Education, Mental Health, and Life Skills. It was launched in April 1980.</p>
+                    <h5 class="mt-4 fw-bold text-dark">Major Objectives:</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Promote research in school education.</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Prepare and publish model textbooks.</li>
+                        <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Organize teacher training programs.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-5" data-aos="fade-left">
+                    <div class="glass-card bg-light">
+                        <h4 class="fw-bold mb-4 border-bottom pb-2">Programme Schedule</h4>
+                        <p><i class="far fa-calendar-check me-2 text-danger"></i><strong>6 Jan:</strong> Inauguration</p>
+                        <p><i class="far fa-calendar-check me-2 text-danger"></i><strong>7-8 Jan:</strong> Competition Days</p>
+                        <p><i class="far fa-calendar-check me-2 text-danger"></i><strong>9 Jan:</strong> Valedictory Function</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="roleplay" class="section-padding bg-white">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5" data-aos="fade-up">Role Play Competition Details</h2>
+            <div class="row g-4">
+                <div class="col-md-5" data-aos="fade-right">
+                    <div class="glass-card">
+                        <h5 class="text-danger fw-bold">Participation Guide</h5>
+                        <p><strong>Target Group:</strong> Class IX Students</p>
+                        <p><strong>Team Size:</strong> 4-5 Players</p>
+                        <p><strong>Time Duration:</strong> 5-6 Minutes</p>
+                        <p><strong>Costume:</strong> School Uniform</p>
+                    </div>
+                </div>
+                <div class="col-md-7" data-aos="fade-left">
+                    <div class="glass-card">
+                        <h5 class="fw-bold">Evaluation Criteria (100 Marks)</h5>
+                        <div class="criteria-row"><span>Coverage of Theme</span> <span class="mark-pill">25</span></div>
+                        <div class="criteria-row"><span>Presentation of Role Play</span> <span class="mark-pill">25</span></div>
+                        <div class="criteria-row"><span>Reflection of Life Skills</span> <span class="mark-pill">30</span></div>
+                        <div class="criteria-row"><span>Viva/Audience Interaction</span> <span class="mark-pill">10</span></div>
+                        <div class="criteria-row"><span>Summarisation</span> <span class="mark-pill">10</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="folkdance" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5" data-aos="fade-up">Folk Dance Competition Details</h2>
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="zoom-in">
+                    <div class="glass-card">
+                        <h5 class="text-primary fw-bold">Performance Themes</h5>
+                        <ul class="mt-3">
+                            <li>Protection of Environment (3Rs)</li>
+                            <li>Growing up Healthy & Mental Health</li>
+                            <li>Gender Equality & Empowerment</li>
+                            <li>Prevention of Substance Misuse</li>
+                            <li>Safe use of Internet & Gadgets</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="glass-card">
+                        <h5 class="fw-bold">Evaluation Criteria</h5>
+                        <div class="criteria-row"><span>Coverage of Theme</span> <span class="mark-pill">25</span></div>
+                        <div class="criteria-row"><span>Presentation & Choreography</span> <span class="mark-pill">20</span></div>
+                        <div class="criteria-row"><span>Life Skills Reflection</span> <span class="mark-pill">35</span></div>
+                        <div class="criteria-row"><span>Viva & Summarisation</span> <span class="mark-pill">20</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="section-padding bg-white text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-4" data-aos="fade-up">Venue Location</h2>
+            <div class="map-container" data-aos="zoom-in">
+                <iframe src="http://googleusercontent.com/maps.google.com/2" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <p class="mt-3 text-muted">Lakshmibai National Institute of Physical Education (LNIPE), Gwalior</p>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-dark text-white pt-5 pb-3">
+        <div class="container text-center">
+            <h4 class="mb-4 text-warning">Contact Coordinators</h4>
+            <div class="row g-3">
+                <div class="col-md-4"><strong>Dr. Narendra Yadav</strong><br><i class="fas fa-phone-alt me-2 text-warning"></i>9993363055</div>
+                <div class="col-md-4"><strong>Shri Avanish Sharma</strong><br><i class="fas fa-phone-alt me-2 text-warning"></i>8226040106</div>
+                <div class="col-md-4"><strong>Mr. Anil Bhadauriya</strong><br><i class="fas fa-phone-alt me-2 text-warning"></i>7044241944</div>
+            </div>
+            <p class="small text-secondary mt-5 border-top pt-3">© 2026 National Council of Educational Research and Training (NCERT)</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="regModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content" style="border-radius: 20px; border: none;">
+                <div class="modal-header bg-danger text-white" style="border-radius: 20px 20px 0 0;">
+                    <h5 class="modal-title fw-bold"><i class="fas fa-edit me-2"></i>Event Registration Form</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="registrationForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">School Name</label>
+                                <input type="text" class="form-control" required placeholder="Enter School Name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">State / UT</label>
+                                <input type="text" class="form-control" required placeholder="Enter State">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Participation Event</label>
+                                <select class="form-select">
+                                    <option>National Folk Dance</option>
+                                    <option>National Role Play</option>
+                                    <option>Both Categories</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-bold">Coordinator Contact</label>
+                                <input type="tel" class="form-control" required placeholder="Phone Number">
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn btn-danger px-5 py-2 fw-bold rounded-pill">SUBMIT REGISTRATION</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        document.getElementById('registrationForm').onsubmit = function(e) {
+            e.preventDefault();
+            alert("Success! Your registration data has been sent.");
+            bootstrap.Modal.getInstance(document.getElementById('regModal')).hide();
+        };
+    </script>
+</body>
+</html>
